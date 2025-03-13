@@ -12,6 +12,7 @@ My coding solutions synced automatically using CodeSync.
 | 4 | [Plus One](https://leetcode.com/problems/plus-one/) | LeetCode #66 | [Python](./leetcode/Easy/plus-one/plus-one.py) |
 | 5 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) | LeetCode #2199 | [Python](./leetcode/Easy/two-furthest-houses-with-different-colors/two-furthest-houses-with-different-colors.py) |
 | 6 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | LeetCode #1635 | [Python](./leetcode/Easy/number-of-good-pairs/number-of-good-pairs.py) |
+| 7 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | LeetCode #1445 | [Java](./leetcode/Medium/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.java) |
 
 ## Binary Search
 
@@ -46,6 +47,12 @@ My coding solutions synced automatically using CodeSync.
 | :--- | :--- | :--- | :--- |
 | 1 | [Plus One](https://leetcode.com/problems/plus-one/) | LeetCode #66 | [Python](./leetcode/Easy/plus-one/plus-one.py) |
 | 2 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | LeetCode #1635 | [Python](./leetcode/Easy/number-of-good-pairs/number-of-good-pairs.py) |
+
+## Sliding Window
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | LeetCode #1445 | [Java](./leetcode/Medium/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.java) |
 
 ## Sorting
 
