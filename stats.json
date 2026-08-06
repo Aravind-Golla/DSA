@@ -1,0 +1,15 @@
+{
+  "shas": {
+    "two-sum": {
+      "two-sum.java": "700b5d1b1cf68317e42f3c5dab9b4f70c36f492a",
+      "README.md": "18092ea3fada6f09d187191cd56110f37435ff3e"
+    },
+    "README.md": {
+      "": "199c8f9631e7cb06b5a1bb8338dcd6de51a44722"
+    },
+    "stats.json": {
+      "": "4a386b63fa0f7018176fdec1716ee529aaf7e2a7"
+    }
+  },
+  "solved": 1
+}
