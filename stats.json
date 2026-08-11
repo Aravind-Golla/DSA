@@ -5,10 +5,10 @@
       "README.md": "18092ea3fada6f09d187191cd56110f37435ff3e"
     },
     "README.md": {
-      "": "33bd374ccb907e8f95792390bd382940f1192435"
+      "": "3d947ae8fe8b98693aed2b20589e8dca0774934d"
     },
     "stats.json": {
-      "": "6ebf620b38f091888f2f0fb576ef18d4438deb72"
+      "": "506fb5b513596fc8b54e425f616854f528f19a53"
     },
     "remove-duplicates-from-sorted-array": {
       "remove-duplicates-from-sorted-array.py": "e7cd4b63c080fd70faccdfc8234dc3269b9f01ed",
@@ -17,7 +17,11 @@
     "score-of-a-string": {
       "score-of-a-string.py": "2c9e0ed2f337475ea21a228e3ee6dafeeed2d3ff",
       "README.md": "c7a699c866511f13df7bbf1560e658d78008fc2c"
+    },
+    "intersection-of-two-arrays": {
+      "intersection-of-two-arrays.py": "d48127565ab12b6df9f0caab1288b625898fef1c",
+      "README.md": "6b0b8e30ea6ceb8b88bd57da6dd4886d3b1da064"
     }
   },
-  "solved": 3
+  "solved": 4
 }
