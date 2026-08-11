@@ -5,15 +5,19 @@
       "README.md": "18092ea3fada6f09d187191cd56110f37435ff3e"
     },
     "README.md": {
-      "": "f866a98dc015effd3ba6850f09321f0c06e16018"
+      "": "33bd374ccb907e8f95792390bd382940f1192435"
     },
     "stats.json": {
-      "": "7c091334251afaa26eb19e734a6fe74cb053b6cc"
+      "": "6ebf620b38f091888f2f0fb576ef18d4438deb72"
     },
     "remove-duplicates-from-sorted-array": {
       "remove-duplicates-from-sorted-array.py": "e7cd4b63c080fd70faccdfc8234dc3269b9f01ed",
       "README.md": "671f8580bab90f63006cab083e00cefbd82e9084"
+    },
+    "score-of-a-string": {
+      "score-of-a-string.py": "2c9e0ed2f337475ea21a228e3ee6dafeeed2d3ff",
+      "README.md": "c7a699c866511f13df7bbf1560e658d78008fc2c"
     }
   },
-  "solved": 2
+  "solved": 3
 }
