@@ -10,12 +10,19 @@ My coding solutions synced automatically using CodeSync.
 | 2 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | LeetCode #26 | [Python](./remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py) |
 | 3 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | LeetCode #349 | [Python](./intersection-of-two-arrays/intersection-of-two-arrays.py) |
 | 4 | [Plus One](https://leetcode.com/problems/plus-one/) | LeetCode #66 | [Python](./leetcode/Easy/plus-one/plus-one.py) |
+| 5 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) | LeetCode #2199 | [Python](./leetcode/Easy/two-furthest-houses-with-different-colors/two-furthest-houses-with-different-colors.py) |
 
 ## Binary Search
 
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | LeetCode #349 | [Python](./intersection-of-two-arrays/intersection-of-two-arrays.py) |
+
+## Greedy
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) | LeetCode #2199 | [Python](./leetcode/Easy/two-furthest-houses-with-different-colors/two-furthest-houses-with-different-colors.py) |
 
 ## Hash Table
 
