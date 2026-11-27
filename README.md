@@ -11,12 +11,19 @@ My coding solutions synced automatically using CodeSync.
 | 3 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | LeetCode #349 | [Python](./intersection-of-two-arrays/intersection-of-two-arrays.py) |
 | 4 | [Plus One](https://leetcode.com/problems/plus-one/) | LeetCode #66 | [Python](./leetcode/Easy/plus-one/plus-one.py) |
 | 5 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) | LeetCode #2199 | [Python](./leetcode/Easy/two-furthest-houses-with-different-colors/two-furthest-houses-with-different-colors.py) |
+| 6 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | LeetCode #1635 | [Python](./leetcode/Easy/number-of-good-pairs/number-of-good-pairs.py) |
 
 ## Binary Search
 
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | LeetCode #349 | [Python](./intersection-of-two-arrays/intersection-of-two-arrays.py) |
+
+## Counting
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | LeetCode #1635 | [Python](./leetcode/Easy/number-of-good-pairs/number-of-good-pairs.py) |
 
 ## Greedy
 
@@ -30,12 +37,14 @@ My coding solutions synced automatically using CodeSync.
 | :--- | :--- | :--- | :--- |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode #1 | [Java](./two-sum/two-sum.java) |
 | 2 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | LeetCode #349 | [Python](./intersection-of-two-arrays/intersection-of-two-arrays.py) |
+| 3 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | LeetCode #1635 | [Python](./leetcode/Easy/number-of-good-pairs/number-of-good-pairs.py) |
 
 ## Math
 
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Plus One](https://leetcode.com/problems/plus-one/) | LeetCode #66 | [Python](./leetcode/Easy/plus-one/plus-one.py) |
+| 2 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | LeetCode #1635 | [Python](./leetcode/Easy/number-of-good-pairs/number-of-good-pairs.py) |
 
 ## Sorting
 

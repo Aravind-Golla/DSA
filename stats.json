@@ -5,10 +5,10 @@
       "README.md": "18092ea3fada6f09d187191cd56110f37435ff3e"
     },
     "README.md": {
-      "": "0c422c5eac7965e148c1f614c08122c7f36a7818"
+      "": "637d34bb28bff06ce4b5e4046723c5eea4325115"
     },
     "stats.json": {
-      "": "d0fa0126807aa75739fc7e24136ec0725f721ad4"
+      "": "cf795ed86ba39c20847479dd091704ceba1671a6"
     },
     "remove-duplicates-from-sorted-array": {
       "remove-duplicates-from-sorted-array.py": "e7cd4b63c080fd70faccdfc8234dc3269b9f01ed",
@@ -29,8 +29,12 @@
     "two-furthest-houses-with-different-colors": {
       "two-furthest-houses-with-different-colors.py": "39d0fd0560f7dc5016fca58ae57e83c8af4c045e",
       "README.md": "92140fd46565ffc719e2643f14594ec28b9a4c64"
+    },
+    "number-of-good-pairs": {
+      "number-of-good-pairs.py": "550514b7f234ab86691cce56ef414e72a4304d16",
+      "README.md": "6e7f82252da5f2e5769d07ab7c5595f3dd7f5b91"
     }
   },
-  "solved": 6,
+  "solved": 7,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }
