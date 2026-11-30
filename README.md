@@ -38,6 +38,7 @@ My coding solutions synced automatically using CodeSync.
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode #1 | [Java](./two-sum/two-sum.java) |
 | 2 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | LeetCode #349 | [Python](./intersection-of-two-arrays/intersection-of-two-arrays.py) |
 | 3 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | LeetCode #1635 | [Python](./leetcode/Easy/number-of-good-pairs/number-of-good-pairs.py) |
+| 4 | [Decode the Message](https://leetcode.com/problems/decode-the-message/) | LeetCode #2406 | [Python](./leetcode/Easy/decode-the-message/decode-the-message.py) |
 
 ## Math
 
@@ -57,6 +58,7 @@ My coding solutions synced automatically using CodeSync.
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Score of a String](https://leetcode.com/problems/score-of-a-string/) | LeetCode #3379 | [Python](./score-of-a-string/score-of-a-string.py) |
+| 2 | [Decode the Message](https://leetcode.com/problems/decode-the-message/) | LeetCode #2406 | [Python](./leetcode/Easy/decode-the-message/decode-the-message.py) |
 
 ## Two Pointers
 
