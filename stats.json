@@ -5,10 +5,10 @@
       "README.md": "18092ea3fada6f09d187191cd56110f37435ff3e"
     },
     "README.md": {
-      "": "9622a7a84481847bb66960de3a321bfee53fc58d"
+      "": "53a0a0dae29fef77e16d619d0303e2397bed3c48"
     },
     "stats.json": {
-      "": "adf1538ee65132fdb0f0497adc3c07391e48f490"
+      "": "7737e399b50b69bca07bad26f46214b5316c6d13"
     },
     "remove-duplicates-from-sorted-array": {
       "remove-duplicates-from-sorted-array.py": "e7cd4b63c080fd70faccdfc8234dc3269b9f01ed",
@@ -41,11 +41,16 @@
     "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold": {
       "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.java": "af7ce2ba22d75a5c9c4312a12302242812b47f28",
       "README.md": "23cd280f06b1c5f2aa5fe3ec3a3de7e59dfc1038"
+    },
+    "hackerrank-welcome-to-java": {
+      "hackerrank-welcome-to-java.java": "93c711586a5e38cef293c2431c92a5218da6f5f3",
+      "README.md": "f85f7ec710e6fddebfd597ddb680f5548c483d65"
     }
   },
-  "solved": 9,
+  "solved": 10,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0IjpmYWxzZSwic3luY0hpc3RvcmljYWxPblZpZXciOnRydWUsImRlc2t0b3BOb3RpZmljYXRpb25zIjp0cnVlLCJ0aGVtZSI6ImFtb2xlZCJ9",
   "platforms": {
-    "leetcode": 9
+    "leetcode": 9,
+    "hackerrank": 1
   }
 }
