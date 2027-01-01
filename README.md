@@ -62,6 +62,12 @@ My coding solutions synced automatically using CodeSync.
 | :--- | :--- | :--- | :--- |
 | 1 | [Missing in ArraySolved](https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1) | LeetCode #701889 | [txt](./geeksforgeeks/Easy/geeksforgeeks-missing-number-in-array1416/geeksforgeeks-missing-number-in-array1416.txt) |
 
+## CodeChef
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Welcome to the CodeChef AI Tutor](https://www.codechef.com/practice/course/linked-lists-new/LINKEDP04/problems/PREP55) | LeetCode #PREP55 | [Python](./codechef/Easy/codechef-prep55/codechef-prep55.py) |
+
 ## Counting
 
 | # | Problem | Platform | Language |

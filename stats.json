@@ -5,10 +5,10 @@
       "README.md": "a3582eca1b7c5f8c57230bc8adbe0d5d4d749940"
     },
     "README.md": {
-      "": "42ad74dea470c250aac71f5c3be67946dc1aba72"
+      "": "649bc21345597bad67f0590c3261c139acb08b75"
     },
     "stats.json": {
-      "": "b5fd4fafc2a42142b7658a46e3e9646b4af9d0ea"
+      "": "35be178e6f4880867946866582c90f8cd8fd9421"
     },
     "remove-duplicates-from-sorted-array": {
       "remove-duplicates-from-sorted-array.py": "e7cd4b63c080fd70faccdfc8234dc3269b9f01ed",
@@ -49,13 +49,18 @@
     "geeksforgeeks-missing-number-in-array1416": {
       "geeksforgeeks-missing-number-in-array1416.txt": "a153ad954ce7842ba8a55426e07caf79d6b1aa07",
       "README.md": "a8df3db3d2b55df510e77b43f050a6971b502ed2"
+    },
+    "codechef-prep55": {
+      "codechef-prep55.py": "ea679e5df1ed0fea60578deb1534abbf993f5ada",
+      "README.md": "2fbba136abc8adafe9bbb43b229cfb1fdde6df86"
     }
   },
-  "solved": 11,
+  "solved": 12,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0IjpmYWxzZSwic3luY0hpc3RvcmljYWxPblZpZXciOnRydWUsImRlc2t0b3BOb3RpZmljYXRpb25zIjp0cnVlLCJ0aGVtZSI6ImFtb2xlZCJ9",
   "platforms": {
     "leetcode": 9,
     "hackerrank": 1,
-    "geeksforgeeks": 1
+    "geeksforgeeks": 1,
+    "codechef": 1
   }
 }
